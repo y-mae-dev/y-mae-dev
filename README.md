@@ -1,15 +1,15 @@
 <h1 align="center">Hi 👋, I'm y-mae!</h1>
-<h3 align="center">A Developer from Japan</h3>
+<h3 align="center">Group Leader / Project Manager at KDDI iret, Inc. (Japan)</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=y-mae-dev&label=Profile%20views&color=0e75b6&style=flat" alt="y-mae-dev" />
 </p>
 
 <p align="center">
-  <a href="https://twitter.com/yu_mae11" target="blank">
+  <a href="https://twitter.com/yu_mae11" target="_blank">
     <img src="https://img.shields.io/twitter/follow/yu_mae11?logo=twitter&style=for-the-badge" alt="yu_mae11" />
   </a>
-  <a href="https://qiita.com/y-mae" target="blank">
+  <a href="https://qiita.com/y-mae" target="_blank">
     <img src="https://qiita-badge.apiapi.app/s/y-mae/posts.svg" alt="Qiita Posts" />
     <img src="https://qiita-badge.apiapi.app/s/y-mae/contributions.svg" alt="Qiita Contributions" />
     <img src="https://qiita-badge.apiapi.app/s/y-mae/followers.svg" alt="Qiita Followers" />
@@ -20,33 +20,37 @@
 
 ## 👨‍💻 About Me
 
-I'm a developer working at iret,inc, a system development company in Japan.
-I mainly engaged in system development, with extensive experience in AWS-based solutions.
-I'm also deeply interested in the field of AI/ML and continuaously explore ways to incorporate these technologies into my work.
+I'm a Group Leader and Project Manager at KDDI iret, Inc. (formerly iret Inc.), an AI and cloud integration company in the KDDI Group, Japan.
+I joined as an engineer in April 2023. After starting with backend API development, I worked on generative AI projects on AWS and Google Cloud.
+In April 2025 I moved to project management, and have also worked on implementation and design in some projects. Since April 2026 I have also been leading a group.
 
-### 🏆 Achievements:
+### 🏆 Achievements
 - Selected as **2024 Japan AWS Jr. Champions**  
   Learn more: [AWS Blog - 2024 Japan AWS Jr. Champions](https://aws.amazon.com/jp/blogs/psa/2024-japan-aws-jr-champions/)
 - Selected as **2026 Japan AWS Top Engineers (AI/ML Data Engineer)**  
   Learn more: [AWS Blog - 2026 Japan AWS Top Engineers](https://aws.amazon.com/jp/blogs/psa/2026-japan-aws-top-engineers/)
+- Selected as **Google Cloud Partner Top Engineer 2026**  
+  Learn more: [Google Cloud Blog - Google Cloud Partner Top Engineer 2026](https://cloud.google.com/blog/ja/topics/partners/announcing-the-winners-of-the-google-cloud-partner-top-engineer-2026-award-program)
 ---
 
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,mysql,aws,gcp" alt="Technical Skills" />
+  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,aws,gcp" alt="Technical Skills" />
 </p>
 
-- 💡 **Python**: Specialized in backend systems and automation with integrating AWS services for about 1 year.
-- 💻 **PHP & Laravel**: Experienced in building web applications for about 1 year.　
+- **Languages**: Python, TypeScript (Next.js)
+- **AWS**: Amazon Bedrock, Bedrock AgentCore, Kendra, Lambda, SAM, CDK, Amplify
+- **Google Cloud**: Gemini Enterprise Agent Platform, Gemini, Cloud Run
+- **Generative AI**: RAG (Amazon Kendra), AI agents (Strands Agents)
+- **AI-assisted development**: Claude Code
+- **CI/CD**: GitHub Actions
 
 ---
 
 ## 🔭 Current Focus
 
-- Developing a RAG-based system and Improving the accuracy of RAG
-- Learning about AI Agent development and related fields (e.g., MCP)
-- Learning **English** to enhance my ability.
+- Managing client projects as PM on AI agents (AWS and Google Cloud)
 
 ---
 ## 🏅 Certificates
@@ -108,7 +112,7 @@ I'm also deeply interested in the field of AI/ML and continuaously explore ways 
 </details>
 
 ---
-## 📝Blogs(Recent Published)
+## 📝 Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Chrome DevTools for Agentsのトークン消費・実行時間をplaywright-cliと比べてみた](https://qiita.com/y-mae/items/170cd4566e4ad01f969e)
@@ -117,13 +121,7 @@ I'm also deeply interested in the field of AI/ML and continuaously explore ways 
 - [GenUの「Agent Builder」ユースケースを使って、お手軽にエージェントを作成して利用してみよう](https://qiita.com/y-mae/items/92842c167a0096dedb91)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-## ⚡ Fun Facts
-
-- 🏃 I love staying active:
-  - Completed a 100-kilometer walk in the **[Tokyo Xtremewalk 100](https://www.asahi.com/xtremewalk/tokyo/)** event.
-  - Occasionally participate in marathon events, enjoying both fun and challenge.
+🎤 Talks: [SpeakerDeck](https://speakerdeck.com/ymae)
 
 ---
 
