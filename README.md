@@ -114,13 +114,13 @@ In April 2025 I moved to project management, and have also worked on implementat
 ## 📝 Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [今年の iret.media 推し記事紹介 〜2026 Japan AWS Top Engineer 前野佑宜 編〜](https://iret.media/215466)
 - [Nova Sonic と AgentCore で作る、英会話の練習相手](https://qiita.com/y-mae/items/e1e295d833bb9f1aa6ee)
 - [【AWS Summit Japan 2026】Agentic RAGの実装からAIデータ基盤の全体像まで〜建築DXの最前線とリアル〜](https://iret.media/200846)
 - [【AWS Summit Japan 2026】Agentic RAG が切り開く製造現場語理解の新たな可能性 〜セッションレポート〜](https://iret.media/200843)
 - [Chrome DevTools for Agentsのトークン消費・実行時間をplaywright-cliと比べてみた](https://qiita.com/y-mae/items/170cd4566e4ad01f969e)
 - [Nano Banana Pro でClaude Code skill のユースケースを「見える化」する](https://qiita.com/y-mae/items/c8d99eb530430ab2c368)
 - [週刊生成AIニュースブログを支える技術 記事品質チェック編](https://zenn.dev/iret/articles/8d592a48e35142)
-- [Claude Code のスキルで、技術ブログのファクトチェックとレビューを仕組み化する](https://qiita.com/y-mae/items/a869b52f2fa401133087)
 <!-- BLOG-POST-LIST:END -->
 
 🎤 Talks: [SpeakerDeck](https://speakerdeck.com/ymae)
