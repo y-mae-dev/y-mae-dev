@@ -56,6 +56,8 @@ In April 2025 I moved to project management, and have also worked on implementat
   <summary>Click to expand</summary>
 
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/badges/c8185644-4f7e-445b-9d36-6bc9162f9e02"><img src="https://images.credly.com/size/80x80/images/d5137ca1-d9a1-4afb-b0da-82711fcb16e9/blob" alt="AWS Securing Agent Identities Demonstrated" title="AWS Securing Agent Identities Demonstrated" width="80" height="80" /></a>
+<a href="https://www.credly.com/badges/ae85f91b-d0bf-4e38-bf69-7256c7d97e7f"><img src="https://images.credly.com/size/80x80/images/b3885091-25bc-42d0-8989-34cca82f3056/blob" alt="AWS Serverless Demonstrated" title="AWS Serverless Demonstrated" width="80" height="80" /></a>
 <a href="https://www.credly.com/badges/b22645ce-a94a-4278-a2c9-0c94e8e0d70e"><img src="https://images.credly.com/size/80x80/images/0376ad65-85fc-48a3-ac47-f4f74a19c929/blob" alt="AWS Databases for Agentic AI Demonstrated" title="AWS Databases for Agentic AI Demonstrated" width="80" height="80" /></a>
 <a href="https://www.credly.com/badges/0f718190-de92-4e2f-82b3-155d118af373"><img src="https://images.credly.com/size/80x80/images/6f40bf38-1725-40d8-99a2-f6bb1bafec0e/blob" alt="AWS Agentic AI Demonstrated" title="AWS Agentic AI Demonstrated" width="80" height="80" /></a>
 <a href="https://www.credly.com/badges/2c1d6914-fde6-4363-87de-f8bb4761393c"><img src="https://images.credly.com/size/80x80/images/ed8c832e-b100-4ab8-8864-2fddb2e87b04/blob" alt="AWS Certified AI Business Strategist" title="AWS Certified AI Business Strategist" width="80" height="80" /></a>
